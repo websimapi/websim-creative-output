@@ -2,12 +2,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Creative Output</title>
+  <title>Whoopee!</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Let's Create Something Amazing!</h1>
-  <p>What would you like to build?</p>
+  <div class="container">
+    <button id="fartButton" aria-label="Make fart sound">
+      <svg viewBox="0 0 100 100" class="cushion">
+        <circle cx="50" cy="50" r="45" class="cushion-base"/>
+        <path class="indent" d="M30,50 Q50,30 70,50 Q50,70 30,50" />
+      </svg>
+    </button>
+    <div class="cloud-container">
+      <svg viewBox="0 0 100 100" class="cloud">
+        <path d="M10,50 Q30,20 50,50 Q70,20 90,50 Q70,80 50,50 Q30,80 10,50" />
+      </svg>
+    </div>
+  </div>
   <script type="module" src="main.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
